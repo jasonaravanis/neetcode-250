@@ -5,7 +5,7 @@ import kotlin.math.sqrt
 
 /*
 
-Naive Solution
+Naive problems.algorithmsAndDataStructuresForBeginners.shortestPathInBinaryMatrix.Solution
 * step 1. calculate the distance from the origin for each point, attach to copy of the points array. Structure: xi, yi, di
 * step 2: sort the points array based on the di value of each element in ascending order
 * step 3: return the first k elements of points, without the di...
@@ -14,7 +14,7 @@ Naive Solution
 * step 2 time: O(n log(n)) and space O(log n)
 * step 3 time: O(k) space O(1)
 
-Better Solution?? Not really. Need a max heap but don't know that yet.
+Better problems.algorithmsAndDataStructuresForBeginners.shortestPathInBinaryMatrix.Solution?? Not really. Need a max heap but don't know that yet.
 Make a linked list
 For each point
 Calculate di
